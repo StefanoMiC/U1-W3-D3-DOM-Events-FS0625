@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U1 W3 D3 DOM Events</title>
+</head>
+
+<body>
+
+    <h1>DOM Events</h1>
+    <p>Gli eventi possono essere applicati in 3 modi diversi ad i nostri elementi:</p>
+    <ol>
+        <li>EVENTO IN LINEA - sul Tag HTML (come attributo di evento)</li>
+        <li>EVENTO TRAMITE METODO SUL NODO - es. Node.addEventListener("nomeEvento", nomeMiaFunzione)</li>
+        <li>EVENTO TRAMITE PROPRIETA' SUL NODO - es. Node.nomeEvento = nomeMiaFunzione</li>
+    </ol>
+
+    <h3>1) IN LINEA</h3>
+    <p>questo metodo lo potremmo usare quando <em>abbiamo già</em> una struttura HTML esistente al quale vogliamo
+        applicare un evento</p>
+
+    <!-- N.M.B. non stai avviando la funzione, stai solamente riferendoti a lei con una sintassi arbitraria che prevede le tonde alla fine () -->
+    <!-- event deve essere scritto esattamente come event non e, ev, ecc... -->
+    <button onclick="handleInlineEvent(event)">Evento In-Line</button>
+
+    <h3>2) TRAMITE METODO SUL NODO</h3>
+    <p>per applicare un evento in questo modo occorrerà selezionare da JS il nodo prima di potergli assegnare l'evento
+    </p>
+
+    <button id="second-btn">Evento tramite METODO sul nodo</button>
+
+    <h3>3) TRAMITE PROPRIETA' SUL NODO</h3>
+    <p>per applicare un evento in questo modo occorrerà selezionare da JS il nodo prima di potergli assegnare l'evento
+    </p>
+
+    <button id="third-btn">Evento tramite PROPRIETA' sul nodo</button>
+
+    <div style="margin-top: 3rem">
+        <input id="test-input" type="text" placeholder="scrivi qualcosa qui">
+        <button id="eye-btn">👁️</button>
+    </div>
+
+    <div id="group-elements">
+        <h3>GESTIONE DEL TARGET/CURRENTTARGET</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio rem vero sint impedit eius esse optio, quod
+            dolore! Doloremque consequatur veniam aspernatur? Soluta dolores quos possimus, dolor nihil quae magni?</p>
+        <button>BOTTONE SENZA EVENTO</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
